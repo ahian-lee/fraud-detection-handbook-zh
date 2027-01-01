@@ -47,4 +47,4 @@
 
 ## 审阅范围
 
-私下审阅。保留原版对照记录，材料变更与实测范围见 [NOTICE](NOTICE.md) 和 [CHECKS](CHECKS.md)。
+社区译本预审稿。保留原版对照记录，材料变更与实测范围见 [NOTICE](NOTICE.md) 和 [CHECKS](CHECKS.md)。
