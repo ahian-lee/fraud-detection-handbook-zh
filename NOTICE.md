@@ -1,6 +1,6 @@
 # 审阅稿的来源与材料处理
 
-**仅供私下核验，未获另行确认请勿公开。** 本目录不含 Git 历史。中文改编以 Yann-Aël Le Borgne、Wissam Siblini、Bertrand Lebichot 和 Gianluca Bontempi 所著 [Reproducible Machine Learning for Credit Card Fraud Detection – Practical Handbook](https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook/tree/81cf7d1714bb7b2f5b496407d9055d91dc68dc25) 为基础。作者、合作机构、资助及致谢见[前言](Foreword.md)。原作者和机构未为本译本背书。
+**社区译本预审稿，非官方出版物。** 本仓库不含上游 Git 历史。中文改编以 Yann-Aël Le Borgne、Wissam Siblini、Bertrand Lebichot 和 Gianluca Bontempi 所著 [Reproducible Machine Learning for Credit Card Fraud Detection – Practical Handbook](https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook/tree/81cf7d1714bb7b2f5b496407d9055d91dc68dc25) 为基础。作者、合作机构、资助及致谢见[前言](Foreword.md)。原作者和机构未为本译本背书。
 
 按[原版声明](https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook/blob/81cf7d1714bb7b2f5b496407d9055d91dc68dc25/README.md#license)，原作者拥有权利的正文、图片和中文改编采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。请保留原作和译本署名、许可链接与修改说明，以相同方式共享改编。原书代码与本项目新增代码采用 [GNU GPLv3](LICENSE)，下述第三方部分保留原有许可。
 
