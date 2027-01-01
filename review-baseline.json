@@ -1,0 +1,162 @@
+{
+  "Foreword.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "9c6fd9efb4e8b421983bc9d9a1a58ae0f2d28ef2c8ff371995f114d3898172f5"
+  ],
+  "Chapter_1_BookContent/BookContent.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "ae4ff58bea4fdbca71388034256e3ee445498e304d5294ecf6d34623fdb2639c"
+  ],
+  "Chapter_1_BookContent/BookContributions.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "8f358b4169ad793953be75988dad7ab56ba274e7d62e5b63bd21e9e088822b19"
+  ],
+  "Chapter_1_BookContent/HowToUse.ipynb": [
+    "12f508136c36402eee12596b0b04593943c2282dc7abbff80ea5c37af6d7f0fb",
+    "99115a864f3eec515f16790ed66c5c07f74e3540e626a7e995eeb63e6d35cd01"
+  ],
+  "Chapter_2_Background/Introduction.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "899b83250cbe8b7a06aa8759fe306ef7dc6a34e0d360ced250db3f12b47e0969"
+  ],
+  "Chapter_2_Background/CreditCardFraud.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "47e1c2828cc258c28afc5185dc5a1b77580352bf9deffcd1ad7b04bb5d5badb8"
+  ],
+  "Chapter_2_Background/FDS.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "3961813963a72378dc07555ca917881d3f6c497a1cc44a4f4051f264061889aa"
+  ],
+  "Chapter_2_Background/MachineLearningForFraudDetection.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "8583ff9397e49b7275c729860587f81707404958d707d3accde88b2aae954f91"
+  ],
+  "Chapter_2_Background/Summary.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "aec125f787b31b05a6d3825b772f6480158ae2a1fa4cc8c82b83cac6cad44133"
+  ],
+  "Chapter_3_GettingStarted/Introduction.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "5072999b08443d788e47d4953357e9bfd7da287730142660cc833e6458710935"
+  ],
+  "Chapter_3_GettingStarted/SimulatedDataset.ipynb": [
+    "fe9f530d4b2400006056eae93d5cd35b9379d3732e1ac955ad5cc8dc97f00d6b",
+    "b350828aba56e7cde59d2b404175a6dc7dc75986e972a0610dbe5bf28e1c4166"
+  ],
+  "Chapter_3_GettingStarted/BaselineFeatureTransformation.ipynb": [
+    "8a6c08414fdcbe43f19e2a99de8c718039aad8814e5bbb400f39cfb261efe2d5",
+    "5ccaec16a4f22e86ecf5bed7084c6d1589318838ed2edda46a05703a71324c06"
+  ],
+  "Chapter_3_GettingStarted/BaselineModeling.ipynb": [
+    "b7679563cde1eab361a556c2346b0532f7fb2696dab94cea4d51727140c92d32",
+    "f5bab623548374b129be4f44df3ca978f1fe5c720e30eb724746cfee588b0c50"
+  ],
+  "Chapter_3_GettingStarted/Baseline_RealWorldData.ipynb": [
+    "fae8141f2dd3c0b2c7b87f355370e79f3752e986148f9b2e3f83d86f7f591948",
+    "6768d04917834f95b85f80417bc1ff545be78e4b4010a002886204cdac6df49e"
+  ],
+  "Chapter_3_GettingStarted/Summary.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "c1582023b6541061571ad78ed55d351c651e4610ba921526ebe8d7ce3d4b568e"
+  ],
+  "Chapter_4_PerformanceMetrics/Introduction.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "6d09351d596af404ab978c0c885044663e7484622ad26ffba4fb7ba0a0ff8d5d"
+  ],
+  "Chapter_4_PerformanceMetrics/ThresholdBased.ipynb": [
+    "bfb48734d92242bc624fa8a12963e2c647503aeb17d088f2d3c9c82db5f0c73d",
+    "1445a01ec159a3f2f65826c1ff56d6fb473963fb1750bfa2777bbf1736b4e5fa"
+  ],
+  "Chapter_4_PerformanceMetrics/ThresholdFree.ipynb": [
+    "f8db7b5e722c565520c1c310759c50fd1ebd2d4e6f3b7728a1a88afb5ec96e51",
+    "ab5cb594cb5be1b019ea6ad090f0e144eccf5a1df5122e7f69d9ffb25d2b4208"
+  ],
+  "Chapter_4_PerformanceMetrics/TopKBased.ipynb": [
+    "3b97fab9e76efa038a0eb57382acaaf5902ab154916245d1ee48b67478354746",
+    "d309dd6323d35ed69a3d4c001ca562caeb940489670f2ce597fa32c47d7b0d20"
+  ],
+  "Chapter_4_PerformanceMetrics/Assessment_RealWorldData.ipynb": [
+    "e92a58dc9eb0eef0d2657e19ee9f857b0a96b7ce0f88b8d40ffe143e56d2bf76",
+    "f73e9412830e78ab12a1dc7a8cf8e2b3f4354a2e29e802fdb816778211efc381"
+  ],
+  "Chapter_4_PerformanceMetrics/Summary.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "11f4973507a62dc1e97f288a2d88bf2593851700424818ea13c230faf1225284"
+  ],
+  "Chapter_5_ModelValidationAndSelection/Introduction.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "287e4191392d7af64e75f566083b67f88c9f69a53d7bdb31b599dcc332f10403"
+  ],
+  "Chapter_5_ModelValidationAndSelection/ValidationStrategies.ipynb": [
+    "b7ca525ffee91b1d74adfa4110ad3cf5d22f99faccce1c777eacc563ccf12aa2",
+    "461e261328e3cc8b83eac929bb78a43e6eb4121cb5cc0f64a4521c4b41060026"
+  ],
+  "Chapter_5_ModelValidationAndSelection/ModelSelection.ipynb": [
+    "aec708cc95399731aaf8b3f89f01845daf5984ac3ac509583a8a77948d621de0",
+    "af22637b97c3906296d9101d2a43fff3e114b0861e956b6dad1efa80936c3c3d"
+  ],
+  "Chapter_5_ModelValidationAndSelection/ModelSelection_RealWorldData.ipynb": [
+    "33accc90cb2271956000997923a438bcf51400be4f0ddf9abbddbb742d473a21",
+    "95d677478fb4f6c863a7f929dc99ddcc38933e97280eb2bd23d489c77bcf227c"
+  ],
+  "Chapter_5_ModelValidationAndSelection/Summary.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "a2bf74e5c9de4955583e09cb8192746bb941a9df2fc547eb6e27ca642ae6407f"
+  ],
+  "Chapter_6_ImbalancedLearning/Introduction.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "46f3b66aa05f37e6b683239d2a6b0328e2a1a1c484b3daf209d7b958e68323f8"
+  ],
+  "Chapter_6_ImbalancedLearning/CostSensitive.ipynb": [
+    "4f1ede1c218e5840e6c066a3e467cef4e690a846cafd6101eb5e903891e67190",
+    "b63a3a8b71b40201a500a9488416bb644bd85d8a4c99a3de7ffe06ad26a616de"
+  ],
+  "Chapter_6_ImbalancedLearning/Resampling.ipynb": [
+    "c689b8f6eb42f2b3bc4bb53fa6e631b88ada3a65459108315055574f9f968f98",
+    "fa7a934ac2eea0417facfe913ebd741bd9aeab98389ec1261affe0e68869da71"
+  ],
+  "Chapter_6_ImbalancedLearning/Ensembling.ipynb": [
+    "3bc979c07a885f14f442b93985e7ebde031c5971ba6c22589d7a8c2e717ca894",
+    "7e3d25c1afd961efdfaeecb4ed0048170be51164dbb8cb78ce782de4521e122d"
+  ],
+  "Chapter_6_ImbalancedLearning/Imbalanced_RealWorldData.ipynb": [
+    "af7962a8f5ce23bc25d575fc27246d6a1f41328c20538dd35e2afcc08aa9193c",
+    "ab7493b3510326e0eb89972e2dda9c22c8353d44bffbcea2bf04922df48582b8"
+  ],
+  "Chapter_6_ImbalancedLearning/Summary.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "b5b132b6b1b089f0bb6a5aaa8fe29eaf0c089c3816c0619b827fb2b345733a22"
+  ],
+  "Chapter_7_DeepLearning/Introduction.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "1a5615aa50b2c910f92af3b5ef782eaa4fc3fcb33f82e3d4314c5183b8049949"
+  ],
+  "Chapter_7_DeepLearning/FeedForwardNeuralNetworks.ipynb": [
+    "26f5b6bad52868be5b9bca93afedec222fd90ba7d6543a0b1799330bd21a0417",
+    "268625aea8218f2fd414b2122e3203f8e8a2832ef1cf79d6051c372bdd7baa36"
+  ],
+  "Chapter_7_DeepLearning/Autoencoders.ipynb": [
+    "d6f1a8b69fcf080bff665250d57e013ac992e6fd15046c970e2c1d7406f4fa49",
+    "b083fe0a5bad14e92899191d25e64873aa39bd47f6b7350f206d616bb493c5a4"
+  ],
+  "Chapter_7_DeepLearning/SequentialModeling.ipynb": [
+    "ba61fee11fa38c68e7601fcc74395fbe267789d1420f2ccb6ab53878bcf8106e",
+    "071da720d1fffbe85a3f8e9e25a656b059686226b47ad200581efcc956787c06"
+  ],
+  "Chapter_7_DeepLearning/RealWorldData.ipynb": [
+    "a158e9c968182dc1e520f5777a97972d7d5be5fed4dca89338bdbad7b29cb8b5",
+    "b147772bb9fd369a1c6d7f78b89ea621aec1a3bd7a2552651d7e065af4cb5976"
+  ],
+  "Chapter_7_DeepLearning/Summary.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "0a71e2f6c1a60326f11bd55c4e7196a15c8f37572306e27597518b5860cde7ed"
+  ],
+  "Chapter_References/shared_functions.ipynb": [
+    "72361b1ad0b5379f3bc8013ba1a55c59aec2ab35b9fee087764a03f94c31b0e3",
+    "6efafedb1882f429efc627186be7f97f68b68bd97c17cfedb20229b3937dbc97"
+  ],
+  "Chapter_References/bibliography.md": [
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "aa5948e60949b33039351a95a795ca31637b74b7ad2b68583e8bbeccc2b4e56a"
+  ]
+}

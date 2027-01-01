@@ -1,0 +1,72 @@
+# Book settings
+title: 信用卡欺诈检测中的可复现机器学习：实践手册（非官方中译本）
+author: <a href="https://mlg.ulb.ac.be/wordpress/">Machine Learning Group (Université Libre de Bruxelles - ULB)</a>.
+copyright: ""
+
+#######################################################################################
+# Execution settings
+execute:
+  execute_notebooks         : "off"  # Whether to execute notebooks at build time. Must be one of ("auto", "force", "cache", "off")
+  cache                     : ""  # A path to the jupyter cache that will be used to store execution artifacs. Defaults to `_build/.jupyter_cache/`
+  exclude_patterns          : ['helper_functions','Chapter_*','Not_to_be_published']  # A list of patterns to *skip* in execution (e.g. a notebook that takes a really long time)
+
+#parse:
+#  myst_enable_extensions:
+#    - html_image
+
+#  myst_extended_syntax: true
+
+#######################################################################################
+# HTML-specific settings
+html:
+  use_edit_page_button      : false  # Whether to add an "edit this page" button to pages. If `true`, repository information in repository: must be filled in
+  use_repository_button     : false  # Whether to add a link to your repository button
+  use_issues_button         : false  # Whether to add an "open an issue" button
+  extra_navbar              : Powered by <a href="https://jupyterbook.org">Jupyter Book</a>  # Will be displayed underneath the left navbar.
+  home_page_in_navbar       : true  # Whether to include your home page in the left Navigation Bar
+  #baseurl                   : "https://fraud-detection-handbook.github.io/fraud-detection-handbook/"  # The base URL where your book will be hosted. Used for creating image previews and social links. e.g.: https://mypage.com/mybook/
+  baseurl: ""
+  use_multitoc_numbering: false
+  comments:
+    hypothesis              : false
+    utterances              : false
+  extra_footer: |
+    <p>
+    代码采用 <a href="https://www.gnu.org/licenses/gpl-3.0.en.html">GNU GPL v3.0 许可</a>。 
+    正文与图片采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/"> CC BY-SA 4.0 许可</a>。
+    </p>
+    
+
+#######################################################################################
+# Launch button settings
+launch_buttons:
+  notebook_interface        : classic  # The interface interactive links will activate ["classic", "jupyterlab"]
+  binderhub_url: ""
+  jupyterhub_url            : ""  # The URL of the JupyterHub (e.g., https://datahub.berkeley.edu)
+  thebe                     : false  # Add a thebe button to pages (requires the repository to run on Binder)
+  colab_url: ""
+
+repository:
+  #url                       : https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook  # The URL to your book's repository
+  url                       : https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook  # The URL to your book's repository
+  path_to_book              : ""  # A path to your book's folder, relative to the repository root.
+  branch                    : main  # Which branch of the repository should be used when creating links
+
+#######################################################################################
+# Advanced and power-user settings
+sphinx:
+#  extra_extensions          :   # A list of extra extensions to load by Sphinx.
+#    - jupyterbook_latex
+  config                    :   # key-value pairs to directly over-ride the Sphinx configuration
+    language: zh_CN
+    html_show_copyright: false
+
+latex:
+  latex_documents:
+    targetname: fraud-detection-handbook.tex
+
+bibtex_bibfiles:
+   - references.bib
+
+
+exclude_patterns: ["_build", ".work", ".venv", "reader", "examples", "README.md", "TRANSLATION.md", "PROGRESS.md", "NOTICE.md", "CHECKS.md", "**/.ipynb_checkpoints"]
