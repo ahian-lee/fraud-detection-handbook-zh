@@ -2,7 +2,7 @@
 
 **[从前言开始](reader/00.md) · [全书目录](reader/README.md) · [翻译进度](PROGRESS.md) · [术语表](TRANSLATION.md)**
 
-**私下审阅稿，未经确认请勿公开。** 非官方简体中文译本，已完成逐节对照，尚待人工终审。详见[验收记录](CHECKS.md)。打开下面的 Markdown 即可阅读，无需启动 Python。每页可回到对应的 MyST 或 Notebook 源文件。原书中“目前”、预测和实验环境都以作者写作时为准。
+**社区译本预审稿，欢迎指出译文、公式或术语问题。** 非官方简体中文译本，已完成逐节对照，尚待人工终审。详见[验收记录](CHECKS.md)。打开下面的 Markdown 即可阅读，无需启动 Python。每页可回到对应的 MyST 或 Notebook 源文件。原书中“目前”、预测和实验环境都以作者写作时为准。
 
 一家发卡行每天只能核查有限数量的卡。一张卡连续触发十次告警，算十次命中，还是只占一个核查名额？要回答这个问题，先选对评估单位，再看模型排序。做支付反欺诈的读者可以从[卡片级 Top-k](reader/18.md)开始，接着看[时序验证](reader/22.md)与[重采样](reader/28.md)。
 
@@ -60,7 +60,7 @@ Yann-Aël Le Borgne、Wissam Siblini、Bertrand Lebichot、Gianluca Bontempi 著
 
 ## English
 
-Private review copy. Do not publish without explicit approval. This unofficial Simplified Chinese edition of *Reproducible Machine Learning for Credit Card Fraud Detection – Practical Handbook* has been checked against the source and awaits human editorial review. [Read the Markdown edition](reader/README.md) or open the linked notebooks for the original code and saved outputs. The source revision is pinned above. Translator notes and independent synthetic examples are separate from the authors’ findings. Chapter 8 was unpublished in this revision. No private transactions are included.
+Community translation preview; corrections to terminology, mathematics and translation are welcome. This unofficial Simplified Chinese edition of *Reproducible Machine Learning for Credit Card Fraud Detection – Practical Handbook* has been checked against the source and awaits human editorial review. [Read the Markdown edition](reader/README.md) or open the linked notebooks for the original code and saved outputs. The source revision is pinned above. Translator notes and independent synthetic examples are separate from the authors’ findings. Chapter 8 was unpublished in this revision. No private transactions are included.
 
 Build the site and regenerate Markdown with the commands above. The build skips notebook execution. The offline smoke test runs selected Chapter 4 cells only. The translation and original explanatory material use CC BY-SA 4.0. Code is licensed under GPLv3. Third-party rights remain with their owners. No endorsement is implied.
 
